@@ -1,5 +1,7 @@
 # Payment API Scenario Playground
 
+https://codemeds.github.io/payment-api-playground.github.io/
+
 A sandbox tool designed to demonstrate different payment API options, payment endpoints, request parameters, responses, and troubleshooting workflows.
 
 ## Overview
